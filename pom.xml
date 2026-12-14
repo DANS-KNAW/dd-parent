@@ -61,7 +61,7 @@
 
         <!-- DANS APIs -->
         <dd-dans-sword2-examples.version>1.2.0</dd-dans-sword2-examples.version>
-        <dd-vault-catalog-api.version>1.2.0</dd-vault-catalog-api.version>
+        <dd-vault-catalog-api.version>3.0.0</dd-vault-catalog-api.version>
         <dd-validate-dans-bag-api.version>1.0.2</dd-validate-dans-bag-api.version>
         <dd-data-vault-api.version>2.1.1</dd-data-vault-api.version>
         <dd-gmh-api.version>0.1.1</dd-gmh-api.version>
